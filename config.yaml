@@ -383,6 +383,11 @@ repositories:
       dtgwg-admins: admin
       dtgwg-maintainers: maintain
     visibility: public
+  - name: vti-glossary
+    teams:
+      dtgwg-admins: admin
+      dtgwg-maintainers: maintain
+    visibility: public
   - name: dtgwg-zkp-spec
     teams:
       dtgwg-admins: admin
