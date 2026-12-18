@@ -576,4 +576,7 @@ repositories:
   - name: vLEI-EGF-4.0-Annual-Update-Public-Review
     visibility: public
   - name: vLEI-EGF-5.0-Annual-Update-Public-Review
+    teams:
+      ctwg-admins: admin
+      ctwg-main-glossary-admins: admin
     visibility: public
