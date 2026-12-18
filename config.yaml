@@ -575,3 +575,5 @@ repositories:
     visibility: public
   - name: vLEI-EGF-4.0-Annual-Update-Public-Review
     visibility: public
+  - name: vLEI-EGF-5.0-Annual-Update-Public-Review
+    visibility: public
